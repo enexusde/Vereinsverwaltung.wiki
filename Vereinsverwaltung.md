@@ -15,4 +15,4 @@ Folgende Sicherheitsbestimmungen erfüllt die Vereinsverwaltung:
 2. Komplett ohne internet nutzbar.
 3. Intuitiv und Leichtgewichtig.
 
-![alt](../../blob/main/docu/mitglied-beispiel.png?raw=true)
+![alt](../blob/main/docu/mitglied-beispiel.png?raw=true)
