@@ -14,3 +14,7 @@ Folgende Sicherheitsbestimmungen erfüllt die Vereinsverwaltung:
 1. Keine Personendaten, keine privaten Informationen - nur die Mitgliedsnummer.
 2. Komplett ohne internet nutzbar.
 3. Intuitiv und Leichtgewichtig.
+
+
+
+![alt](../blob/main/docu/mitglied-beispiel.png?raw=true)
