@@ -14,7 +14,7 @@ Folgende Sicherheitsbestimmungen erfüllt die Vereinsverwaltung:
 1. Keine Personendaten, keine privaten Informationen - nur die Mitgliedsnummer.
 2. Komplett ohne internet nutzbar.
 3. Intuitiv und Leichtgewichtig.
-
+4. Passwort per Argon2id (512 MB RAM, 4 Iterationen) abgeleitet und mit XChaCha20-Poly1305 verschlüsselt.
 
 
 ![alt](../blob/main/docu/mitglied-beispiel.png?raw=true)
